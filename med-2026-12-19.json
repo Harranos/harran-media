@@ -1,0 +1,39 @@
+{
+  "stem": "med-2026-12-19",
+  "channel": "med",
+  "title": "رجلك تنمّلت؟ هذا اللي صار",
+  "topic": "تنميل الرجل لما تقعد عليها: العصب الوركي ينضغط",
+  "media_url": "https://raw.githubusercontent.com/Harranos/harran-media/m-med-2026-12-19/med-2026-12-19.mp4",
+  "publish_at": "2026-12-19T10:05:00.000Z",
+  "draft_only": false,
+  "destinations": [
+    {
+      "service": "instagram",
+      "accountId": "17841480025586511",
+      "text": "ليش رجلك تتنمّل لما تقعد عليها؟ العصب الوركي ينضغط وما توصل رسايله لدماغك.\nعرضه يوصل سنتيمترين، وأسرع رسايله توصل ١٠٠ متر بالثانية، والتنميل يروح بعد دقايق. ابعثه لأبوك اللي يقعد على رجله 👇\nمحتوى تعليمي وليس نصيحة طبية\n📚 المصادر: Cleveland Clinic - Sciatic nerve، NHS - Pins and needles، NIH Bookshelf - Neuroscience (conduction velocity of myelinated axons)\n\n#تنميل #الأعصاب #صحتك #جسمك #طب",
+      "platformSpecificContent": {
+        "instagram_contentType": "REEL",
+        "instagram_is_ai_generated": true
+      }
+    },
+    {
+      "service": "youtube",
+      "accountId": "UCWsovK573vMboswx1-LRdgw",
+      "text": "ليش رجلك تتنمّل لما تقعد عليها؟ العصب الوركي ينضغط وما توصل رسايله لدماغك.\nعرضه يوصل سنتيمترين، وأسرع رسايله توصل ١٠٠ متر بالثانية، والتنميل يروح بعد دقايق. ابعثه لأبوك اللي يقعد على رجله 👇\nمحتوى تعليمي وليس نصيحة طبية\n📚 المصادر: Cleveland Clinic - Sciatic nerve، NHS - Pins and needles، NIH Bookshelf - Neuroscience (conduction velocity of myelinated axons)\n\n#تنميل #الأعصاب #صحتك",
+      "platformSpecificContent": {
+        "youtube_title": "رجلك تنمّلت؟ هذا اللي صار",
+        "youtube_privacyStatus": "public",
+        "youtube_containsSyntheticMedia": true
+      }
+    },
+    {
+      "service": "tiktok",
+      "accountId": "-000BPECanesu56imuVUo_QLtAsTlRYlBVYQ",
+      "text": "ليش رجلك تتنمّل لما تقعد عليها؟ العصب الوركي ينضغط وما توصل رسايله لدماغك.\nعرضه يوصل سنتيمترين، وأسرع رسايله توصل ١٠٠ متر بالثانية، والتنميل يروح بعد دقايق. ابعثه لأبوك اللي يقعد على رجله 👇\nمحتوى تعليمي وليس نصيحة طبية\n📚 المصادر: Cleveland Clinic - Sciatic nerve، NHS - Pins and needles، NIH Bookshelf - Neuroscience (conduction velocity of myelinated axons)\n\n#تنميل #الأعصاب #صحتك #جسمك #طب",
+      "platformSpecificContent": {
+        "tiktok_privacyStatus": "PUBLIC_TO_EVERYONE",
+        "tiktok_is_aigc": true
+      }
+    }
+  ]
+}
