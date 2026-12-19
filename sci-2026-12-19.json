@@ -1,0 +1,39 @@
+{
+  "stem": "sci-2026-12-19",
+  "channel": "sci",
+  "title": "البحر انسحب فجأة؟ اركض للأعلى",
+  "topic": "البحر انسحب فجأة: اركض للأعلى، التسونامي جاي",
+  "media_url": "https://raw.githubusercontent.com/Harranos/harran-media/m-sci-2026-12-19/sci-2026-12-19.mp4",
+  "publish_at": "2026-12-19T08:39:00.000Z",
+  "draft_only": false,
+  "destinations": [
+    {
+      "service": "instagram",
+      "accountId": "17841463841290864",
+      "text": "وش تسوي لو البحر انسحب فجأة؟ لا تتفرج، اركض للمكان الأعلى والأبعد عن الشاطئ.\nالتسونامي يركض بالبحر العميق بسرعة ٨٠٠ كيلو بالساعة، وبين الموجة والثانية من ٥ دقايق إلى ساعتين. ابعثه لرفيقك اللي يحب البحر 👇\n📚 المصادر: NWS - Tsunami: about tsunamis، NOAA JetStream - Tsunami propagation / fast facts، NWS - Tsunami safety: before\n\n#تسونامي #البحر #سلامتك #علوم #معلومة_علمية",
+      "platformSpecificContent": {
+        "instagram_contentType": "REEL",
+        "instagram_is_ai_generated": true
+      }
+    },
+    {
+      "service": "youtube",
+      "accountId": "UCwugKgXvTc3c90hLpT0rpYQ",
+      "text": "وش تسوي لو البحر انسحب فجأة؟ لا تتفرج، اركض للمكان الأعلى والأبعد عن الشاطئ.\nالتسونامي يركض بالبحر العميق بسرعة ٨٠٠ كيلو بالساعة، وبين الموجة والثانية من ٥ دقايق إلى ساعتين. ابعثه لرفيقك اللي يحب البحر 👇\n📚 المصادر: NWS - Tsunami: about tsunamis، NOAA JetStream - Tsunami propagation / fast facts، NWS - Tsunami safety: before\n\n#تسونامي #البحر #سلامتك",
+      "platformSpecificContent": {
+        "youtube_title": "البحر انسحب فجأة؟ اركض للأعلى",
+        "youtube_privacyStatus": "public",
+        "youtube_containsSyntheticMedia": true
+      }
+    },
+    {
+      "service": "tiktok",
+      "accountId": "-000hbGR1COG-pTPxlw8vv7lOnUlUgGBKMDH",
+      "text": "وش تسوي لو البحر انسحب فجأة؟ لا تتفرج، اركض للمكان الأعلى والأبعد عن الشاطئ.\nالتسونامي يركض بالبحر العميق بسرعة ٨٠٠ كيلو بالساعة، وبين الموجة والثانية من ٥ دقايق إلى ساعتين. ابعثه لرفيقك اللي يحب البحر 👇\n📚 المصادر: NWS - Tsunami: about tsunamis، NOAA JetStream - Tsunami propagation / fast facts، NWS - Tsunami safety: before\n\n#تسونامي #البحر #سلامتك #علوم #معلومة_علمية",
+      "platformSpecificContent": {
+        "tiktok_privacyStatus": "PUBLIC_TO_EVERYONE",
+        "tiktok_is_aigc": true
+      }
+    }
+  ]
+}
