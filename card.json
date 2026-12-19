@@ -1,0 +1,60 @@
+{
+  "kind": "card",
+  "stem": "sci-2026-12-19",
+  "channel": "sci",
+  "date": "2026-12-19",
+  "title": "البحر انسحب فجأة؟ اركض",
+  "topic": "البحر انسحب فجأة: التسونامي | اركض للأعلى",
+  "draft_only": false,
+  "media": {
+    "post": [
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-sci-2026-12-19/post-1.jpg",
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-sci-2026-12-19/post-2.jpg",
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-sci-2026-12-19/post-3.jpg",
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-sci-2026-12-19/post-4.jpg",
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-sci-2026-12-19/post-5.jpg"
+    ],
+    "story": [
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-sci-2026-12-19/story.jpg"
+    ]
+  },
+  "destinations": [
+    {
+      "key": "instagram:post",
+      "service": "instagram",
+      "accountId": "17841463841290864",
+      "media": "post",
+      "text": "البحر انسحب فجأة؟\n\nامش للمكان الأعلى والأبعد عن الشاطئ، وابقَ هناك لين يقولون إنه آمن.\n\nالمصادر: NWS، NOAA\n\nمين رفيقك اللي يحب البحر؟ ابعثه له 👇\n\n#تسونامي #البحر #سلامتك #علوم",
+      "scheduledTime": "2026-12-19T15:02:00.000Z",
+      "platformSpecificContent": {
+        "instagram_contentType": "CAROUSEL",
+        "instagram_is_ai_generated": false
+      }
+    },
+    {
+      "key": "instagram:story",
+      "service": "instagram",
+      "accountId": "17841463841290864",
+      "media": "story",
+      "text": "وش بتسوي لو البحر انسحب فجأة وبان القاع؟",
+      "scheduledTime": "2026-12-19T15:32:00.000Z",
+      "platformSpecificContent": {
+        "instagram_contentType": "STORY",
+        "instagram_is_ai_generated": false
+      }
+    },
+    {
+      "key": "tiktok:post",
+      "service": "tiktok",
+      "accountId": "-000hbGR1COG-pTPxlw8vv7lOnUlUgGBKMDH",
+      "media": "post",
+      "text": "البحر انسحب فجأة؟\n\nامش للمكان الأعلى والأبعد عن الشاطئ، وابقَ هناك لين يقولون إنه آمن.\n\nالمصادر: NWS، NOAA\n\nمين رفيقك اللي يحب البحر؟ ابعثه له 👇\n\n#تسونامي #البحر #سلامتك #علوم",
+      "scheduledTime": "2026-12-19T15:02:00.000Z",
+      "platformSpecificContent": {
+        "tiktok_privacyStatus": "PUBLIC_TO_EVERYONE",
+        "tiktok_title": "البحر انسحب فجأة؟ اركض",
+        "tiktok_auto_add_music": false
+      }
+    }
+  ]
+}
