@@ -1,0 +1,47 @@
+{
+  "kind": "card",
+  "stem": "med-2026-12-19",
+  "channel": "med",
+  "date": "2026-12-19",
+  "title": "رجلك تنمّلت؟ هذا اللي صار",
+  "topic": "تنميل الرجل لما تقعد عليها | العصب الوركي",
+  "draft_only": false,
+  "media": {
+    "post": [
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-med-2026-12-19/post-1.jpg",
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-med-2026-12-19/post-2.jpg",
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-med-2026-12-19/post-3.jpg",
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-med-2026-12-19/post-4.jpg",
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-med-2026-12-19/post-5.jpg"
+    ],
+    "story": [
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-med-2026-12-19/story.jpg"
+    ]
+  },
+  "destinations": [
+    {
+      "key": "instagram:post",
+      "service": "instagram",
+      "accountId": "17841480025586511",
+      "media": "post",
+      "text": "رجلك تنمّلت وأنت قاعد؟\n\nحرّك رجلك قبل ما تتنمّل، وإذا صار كثير بدون سبب اسأل دكتور.\n\nالمصادر: Cleveland Clinic، NIH Bookshelf، StatPearls\n\nمين أكثر واحد بعائلتك يقعد على رجله؟ ابعثه له 👇\n\n#تنميل #الأعصاب #صحتك #جسمك\n\nمحتوى تعليمي وليس نصيحة طبية",
+      "scheduledTime": "2026-12-19T16:05:00.000Z",
+      "platformSpecificContent": {
+        "instagram_contentType": "CAROUSEL",
+        "instagram_is_ai_generated": false
+      }
+    },
+    {
+      "key": "instagram:story",
+      "service": "instagram",
+      "accountId": "17841480025586511",
+      "media": "story",
+      "text": "وش تسوي لو رجلك تنمّلت وأنت قاعد؟",
+      "scheduledTime": "2026-12-19T16:35:00.000Z",
+      "platformSpecificContent": {
+        "instagram_contentType": "STORY",
+        "instagram_is_ai_generated": false
+      }
+    }
+  ]
+}
