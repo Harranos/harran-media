@@ -1,0 +1,60 @@
+{
+  "kind": "card",
+  "stem": "med-2026-12-20",
+  "channel": "med",
+  "date": "2026-12-20",
+  "title": "الغرق ما يشبه الأفلام",
+  "topic": "الغرق الصامت | الطفل بالمسبح",
+  "draft_only": false,
+  "media": {
+    "post": [
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-med-2026-12-20/post-1.jpg",
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-med-2026-12-20/post-2.jpg",
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-med-2026-12-20/post-3.jpg",
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-med-2026-12-20/post-4.jpg",
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-med-2026-12-20/post-5.jpg"
+    ],
+    "story": [
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-med-2026-12-20/story.jpg"
+    ]
+  },
+  "destinations": [
+    {
+      "key": "instagram:post",
+      "service": "instagram",
+      "accountId": "17841480025586511",
+      "media": "post",
+      "text": "ولدك بالمسبح وأنت جنبه؟\n\nجسمه واقف بالماء، ما يلوّح، وما يتكلم. اسحبه بعصا أو حبل أو طوف واتصل بالإسعاف.\n\nالمصادر: PMC، CDC، Red Cross (عبر NBC)\n\nمين أكثر واحد بعائلتك يترك الأولاد لحالهم بالمسبح؟ ابعتها له 👇\n\n#سلامة_الأطفال #المسبح #الإسعافات_الأولية #صحتك\n\nمحتوى تعليمي وليس نصيحة طبية",
+      "scheduledTime": "2026-12-20T15:21:00.000Z",
+      "platformSpecificContent": {
+        "instagram_contentType": "CAROUSEL",
+        "instagram_is_ai_generated": false
+      }
+    },
+    {
+      "key": "instagram:story",
+      "service": "instagram",
+      "accountId": "17841480025586511",
+      "media": "story",
+      "text": "ولدك ساكت وواقف بالماء، وش تسوي؟",
+      "scheduledTime": "2026-12-20T15:51:00.000Z",
+      "platformSpecificContent": {
+        "instagram_contentType": "STORY",
+        "instagram_is_ai_generated": false
+      }
+    },
+    {
+      "key": "tiktok:post",
+      "service": "tiktok",
+      "accountId": "-000BPECanesu56imuVUo_QLtAsTlRYlBVYQ",
+      "media": "post",
+      "text": "ولدك بالمسبح وأنت جنبه؟\n\nجسمه واقف بالماء، ما يلوّح، وما يتكلم. اسحبه بعصا أو حبل أو طوف واتصل بالإسعاف.\n\nالمصادر: PMC، CDC، Red Cross (عبر NBC)\n\nمين أكثر واحد بعائلتك يترك الأولاد لحالهم بالمسبح؟ ابعتها له 👇\n\n#سلامة_الأطفال #المسبح #الإسعافات_الأولية #صحتك\n\nمحتوى تعليمي وليس نصيحة طبية",
+      "scheduledTime": "2026-12-20T15:21:00.000Z",
+      "platformSpecificContent": {
+        "tiktok_privacyStatus": "PUBLIC_TO_EVERYONE",
+        "tiktok_title": "الغرق ما يشبه الأفلام",
+        "tiktok_auto_add_music": false
+      }
+    }
+  ]
+}
