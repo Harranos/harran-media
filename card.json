@@ -1,0 +1,61 @@
+{
+  "kind": "card",
+  "stem": "sci-2026-12-20",
+  "channel": "sci",
+  "date": "2026-12-20",
+  "title": "مجفف وقع بالماء؟ لا تلمسه",
+  "topic": "مجفف الشعر وقع بالحوض | الكهرباء والماء",
+  "draft_only": false,
+  "media": {
+    "post": [
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-sci-2026-12-20/post-1.jpg",
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-sci-2026-12-20/post-2.jpg",
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-sci-2026-12-20/post-3.jpg",
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-sci-2026-12-20/post-4.jpg",
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-sci-2026-12-20/post-5.jpg"
+    ],
+    "story": [
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-sci-2026-12-20/story.jpg"
+    ]
+  },
+  "destinations": [
+    {
+      "key": "instagram:post",
+      "service": "instagram",
+      "accountId": "17841463841290864",
+      "media": "post",
+      "text": "مجفف الشعر وقع بحوض الماء؟\n\nلا تلمس المجفف ولا الماء، اطفي القاطع الرئيسي أول، وبعدين اسحب القابس.\n\nالمصادر: NIH PMC، StatPearls\n\nمين أكثر وحدة بعائلتك تجفف شعرها بالحمام؟ ابعتها لها 👇\n\n#الكهرباء #سلامة_المنزل #فيزياء #علوم",
+      "scheduledTime": "2026-12-20T14:44:00.000Z",
+      "platformSpecificContent": {
+        "instagram_contentType": "CAROUSEL",
+        "instagram_is_ai_generated": false
+      }
+    },
+    {
+      "key": "instagram:story",
+      "service": "instagram",
+      "accountId": "17841463841290864",
+      "media": "story",
+      "index": 0,
+      "text": "مجفف وقع بحوض الماء، وش تسوي أول؟",
+      "scheduledTime": "2026-12-20T15:14:00.000Z",
+      "platformSpecificContent": {
+        "instagram_contentType": "STORY",
+        "instagram_is_ai_generated": false
+      }
+    },
+    {
+      "key": "tiktok:post",
+      "service": "tiktok",
+      "accountId": "-000hbGR1COG-pTPxlw8vv7lOnUlUgGBKMDH",
+      "media": "post",
+      "text": "مجفف الشعر وقع بحوض الماء؟\n\nلا تلمس المجفف ولا الماء، اطفي القاطع الرئيسي أول، وبعدين اسحب القابس.\n\nالمصادر: NIH PMC، StatPearls\n\nمين أكثر وحدة بعائلتك تجفف شعرها بالحمام؟ ابعتها لها 👇\n\n#الكهرباء #سلامة_المنزل #فيزياء #علوم",
+      "scheduledTime": "2026-12-20T14:44:00.000Z",
+      "platformSpecificContent": {
+        "tiktok_privacyStatus": "PUBLIC_TO_EVERYONE",
+        "tiktok_title": "مجفف وقع بالماء؟ لا تلمسه",
+        "tiktok_auto_add_music": false
+      }
+    }
+  ]
+}
