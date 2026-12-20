@@ -1,0 +1,42 @@
+{
+  "stem": "med-2026-12-20",
+  "channel": "med",
+  "title": "الغرق ما يشبه الأفلام",
+  "topic": "الغرق الصامت: الطفل بالمسبح ما يصرخ",
+  "media_url": "https://raw.githubusercontent.com/Harranos/harran-media/m-med-2026-12-20/med-2026-12-20.mp4",
+  "publish_at": "2026-12-20T03:42:00.000Z",
+  "draft_only": false,
+  "destinations": [
+    {
+      "service": "instagram",
+      "accountId": "17841480025586511",
+      "text": "ولدك بالمسبح وأنت جنبه؟ الغرق صامت، ما فيه صراخ ولا تلويح.\nالغريق يكافح من ٢٠ إلى ٦٠ ثانية فقط. مد له عصا أو حبل أو طوف وأنت واقف على الأرض، ولا تنط وراه.\nكم مرة تركت ولدك يسبح لحاله؟ جاوب برقم. ابعتها لأبو الأولاد اللي يحب المسبح 👇\nمحتوى تعليمي وليس نصيحة طبية. المصادر: CDC، Red Cross\n📚 المصادر: PMC - The experience of drowning (review of Pia's instinctive drowning response)، CDC - Drowning facts، CDC - Vital Signs: Drowning\n\n#سلامة_الأطفال #المسبح #الإسعافات_الأولية #صحتك #طب",
+      "platformSpecificContent": {
+        "instagram_contentType": "REEL",
+        "instagram_is_ai_generated": true,
+        "instagram_first_comment": "كم مرة تركت ولدك يسبح لحاله؟ جاوب برقم 👇"
+      }
+    },
+    {
+      "service": "youtube",
+      "accountId": "UCWsovK573vMboswx1-LRdgw",
+      "text": "ولدك بالمسبح وأنت جنبه؟ الغرق صامت، ما فيه صراخ ولا تلويح.\nالغريق يكافح من ٢٠ إلى ٦٠ ثانية فقط. مد له عصا أو حبل أو طوف وأنت واقف على الأرض، ولا تنط وراه.\nكم مرة تركت ولدك يسبح لحاله؟ جاوب برقم. ابعتها لأبو الأولاد اللي يحب المسبح 👇\nمحتوى تعليمي وليس نصيحة طبية. المصادر: CDC، Red Cross\n📚 المصادر: PMC - The experience of drowning (review of Pia's instinctive drowning response)، CDC - Drowning facts، CDC - Vital Signs: Drowning\n\n#سلامة_الأطفال #المسبح #الإسعافات_الأولية",
+      "platformSpecificContent": {
+        "youtube_title": "الغرق ما يشبه الأفلام",
+        "youtube_privacyStatus": "public",
+        "youtube_containsSyntheticMedia": true,
+        "youtube_first_comment": "كم مرة تركت ولدك يسبح لحاله؟ جاوب برقم 👇"
+      }
+    },
+    {
+      "service": "tiktok",
+      "accountId": "-000BPECanesu56imuVUo_QLtAsTlRYlBVYQ",
+      "text": "ولدك بالمسبح وأنت جنبه؟ الغرق صامت، ما فيه صراخ ولا تلويح.\nالغريق يكافح من ٢٠ إلى ٦٠ ثانية فقط. مد له عصا أو حبل أو طوف وأنت واقف على الأرض، ولا تنط وراه.\nكم مرة تركت ولدك يسبح لحاله؟ جاوب برقم. ابعتها لأبو الأولاد اللي يحب المسبح 👇\nمحتوى تعليمي وليس نصيحة طبية. المصادر: CDC، Red Cross\n📚 المصادر: PMC - The experience of drowning (review of Pia's instinctive drowning response)، CDC - Drowning facts، CDC - Vital Signs: Drowning\n\n#سلامة_الأطفال #المسبح #الإسعافات_الأولية #صحتك #طب",
+      "platformSpecificContent": {
+        "tiktok_privacyStatus": "PUBLIC_TO_EVERYONE",
+        "tiktok_is_aigc": true,
+        "tiktok_first_comment": "كم مرة تركت ولدك يسبح لحاله؟ جاوب برقم 👇"
+      }
+    }
+  ]
+}
