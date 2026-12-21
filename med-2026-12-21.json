@@ -1,0 +1,60 @@
+{
+  "stem": "med-2026-12-21",
+  "channel": "med",
+  "title": "بطارية الريموت وطفلك",
+  "topic": "البطارية الزر: ابتلعتها بنتك؟ الطوارئ فوراً",
+  "media_url": "https://raw.githubusercontent.com/Harranos/harran-media/m-med-2026-12-21/med-2026-12-21.mp4",
+  "publish_at": "2026-12-21T03:38:00.000Z",
+  "draft_only": false,
+  "destinations": [
+    {
+      "service": "instagram",
+      "accountId": "17841480025586511",
+      "text": "بنتك ابتلعت بطارية الريموت؟ عندك ساعتين.\nالبطارية الزر لازم تنشال من المريء خلال ساعتين، وممكن ما تشوف أي علامة. خذه للطوارئ فوراً، بدون أكل ولا شرب ولا تقيؤ، واتصل بالإسعاف إذا اختنق أو سال لعابه.\nاكتب ١ أو ٢: ريموتك بمسمار أو ينفتح بإصبع؟\nابعتها لأم أي طفل صغير 👇\nمحتوى تعليمي وليس نصيحة طبية. المصادر: NHS، PMC، AAP\n📚 المصادر: NHS Royal Cornwall Hospitals - Button battery or magnet ingestion clinical guideline، PMC - Current management of button battery injuries، PMC - Battery Ingestion in Children, an Ongoing Challenge (cites NPDS 1985-2017)\n\n#سلامة_الأطفال #الإسعافات_الأولية #بطارية #صحتك #طب",
+      "platformSpecificContent": {
+        "instagram_contentType": "REEL",
+        "instagram_is_ai_generated": true,
+        "instagram_first_comment": "أبو سلامة: اكتب ١ أو ٢: ريموتك بمسمار أو ينفتح بإصبع؟"
+      }
+    },
+    {
+      "service": "youtube",
+      "accountId": "UCWsovK573vMboswx1-LRdgw",
+      "text": "بطارية الريموت وطفلك: عندك ساعتين. الطوارئ فوراً، بدون أكل ولا شرب ولا تقيؤ، والإسعاف إذا اختنق أو سال لعابه. اكتب ١ أو ٢: ريموتك بمسمار أو ينفتح بإصبع؟ ابعتها لأم أي طفل صغير. محتوى تعليمي وليس نصيحة طبية.\n\n#سلامة_الأطفال #الإسعافات_الأولية #بطارية",
+      "platformSpecificContent": {
+        "youtube_title": "بطارية الريموت وطفلك",
+        "youtube_privacyStatus": "public",
+        "youtube_containsSyntheticMedia": true,
+        "youtube_first_comment": "أبو سلامة: اكتب ١ أو ٢: ريموتك بمسمار أو ينفتح بإصبع؟"
+      }
+    },
+    {
+      "service": "tiktok",
+      "accountId": "-000BPECanesu56imuVUo_QLtAsTlRYlBVYQ",
+      "text": "بنتك ابتلعت بطارية الريموت؟ عندك ساعتين. خذه للطوارئ فوراً، بدون أكل ولا شرب ولا تقيؤ، واتصل بالإسعاف إذا اختنق أو سال لعابه. اكتب ١ أو ٢: ريموتك بمسمار أو ينفتح بإصبع؟ ابعتها لأم أي طفل صغير. محتوى تعليمي وليس نصيحة طبية.\n\n#سلامة_الأطفال #الإسعافات_الأولية #بطارية #صحتك #طب",
+      "platformSpecificContent": {
+        "tiktok_privacyStatus": "PUBLIC_TO_EVERYONE",
+        "tiktok_is_aigc": true,
+        "tiktok_first_comment": "أبو سلامة: اكتب ١ أو ٢: ريموتك بمسمار أو ينفتح بإصبع؟"
+      }
+    }
+  ],
+  "reply_bank": [
+    "مساعد الذكاء الاصطناعي: لا تعطه شي من عندك. اتصل بالطوارئ أو الإسعاف وهم يقولون لك. لا تنتظر.",
+    "أبو سلامة: حتى لو ما فيه أعراض، البطارية ممكن تأذي المريء. لا تنتظر، روح الطوارئ.",
+    "مساعد الذكاء الاصطناعي: إذا اختنق أو سال لعابه أو صعب عليه التنفس، اتصل بالإسعاف فوراً.",
+    "أبو سلامة: لا تخليه يتقيأ. روح الطوارئ فوراً.",
+    "مساعد الذكاء الاصطناعي: خذ معك بطارية مثلها أو علبتها عشان الدكتور يعرف نوعها وحجمها."
+  ],
+  "ai_label_required": true,
+  "series": "أنقذ أهلك",
+  "episode_no": 1,
+  "pillar": "A",
+  "primary_cta": "send",
+  "binary_question": "اكتب ١ أو ٢: ريموتك بمسمار أو ينفتح بإصبع؟",
+  "reply_seeds": [
+    "هل أعطيه عسل أو ماء قبل ما نوصل؟",
+    "الطفل ما فيه أي أعراض، أنتظر؟",
+    "كيف أعرف إن البطارية بالمريء؟"
+  ]
+}
