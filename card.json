@@ -1,0 +1,89 @@
+{
+  "kind": "card",
+  "stem": "med-2026-12-21",
+  "channel": "med",
+  "date": "2026-12-21",
+  "title": "بطارية الريموت وطفلك",
+  "topic": "البطارية الزر | طفل ابتلع بطارية الريموت",
+  "draft_only": false,
+  "media": {
+    "post": [
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-med-2026-12-21/post-1.jpg",
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-med-2026-12-21/post-2.jpg",
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-med-2026-12-21/post-3.jpg",
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-med-2026-12-21/post-4.jpg",
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-med-2026-12-21/post-5.jpg"
+    ],
+    "story": [
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-med-2026-12-21/story.jpg",
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-med-2026-12-21/story-2.jpg",
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-med-2026-12-21/story-3.jpg"
+    ]
+  },
+  "destinations": [
+    {
+      "key": "instagram:post",
+      "service": "instagram",
+      "accountId": "17841480025586511",
+      "media": "post",
+      "text": "بنتك ابتلعت بطارية الريموت؟\n\nالطوارئ فوراً، بدون أكل أو شرب أو تقيؤ، والإسعاف إذا اختنق أو سال لعابه.\n\nالمصادر: NHS (إرشاد مستشفى)، PMC\n\nمين أم بعائلتك عندها طفل صغير وريموتها ينفتح بإصبع؟ ابعتها لها 👇 محتوى تعليمي وليس نصيحة طبية. الإسعاف إذا اختنق.\n\n#سلامة_الأطفال #الإسعافات_الأولية #بطارية #صحتك\n\nمحتوى تعليمي وليس نصيحة طبية",
+      "scheduledTime": "2026-12-21T17:26:00.000Z",
+      "platformSpecificContent": {
+        "instagram_contentType": "CAROUSEL",
+        "instagram_is_ai_generated": false
+      }
+    },
+    {
+      "key": "instagram:story",
+      "service": "instagram",
+      "accountId": "17841480025586511",
+      "media": "story",
+      "index": 0,
+      "text": "طفلك ابتلع بطارية الريموت وهو يلعب ومرتاح، وش تسوي؟",
+      "scheduledTime": "2026-12-21T17:56:00.000Z",
+      "platformSpecificContent": {
+        "instagram_contentType": "STORY",
+        "instagram_is_ai_generated": false
+      }
+    },
+    {
+      "key": "instagram:story-2",
+      "service": "instagram",
+      "accountId": "17841480025586511",
+      "media": "story",
+      "index": 1,
+      "text": "الجواب: الطوارئ فوراً: البطارية تنشال خلال ساعتين، وبدون أكل أو شرب أو تقيؤ.",
+      "scheduledTime": "2026-12-21T17:58:00.000Z",
+      "platformSpecificContent": {
+        "instagram_contentType": "STORY",
+        "instagram_is_ai_generated": false
+      }
+    },
+    {
+      "key": "instagram:story-3",
+      "service": "instagram",
+      "accountId": "17841480025586511",
+      "media": "story",
+      "index": 2,
+      "text": "ابعت ريل اليوم لأم أي طفل صغير",
+      "scheduledTime": "2026-12-21T18:00:00.000Z",
+      "platformSpecificContent": {
+        "instagram_contentType": "STORY",
+        "instagram_is_ai_generated": false
+      }
+    },
+    {
+      "key": "tiktok:post",
+      "service": "tiktok",
+      "accountId": "-000BPECanesu56imuVUo_QLtAsTlRYlBVYQ",
+      "media": "post",
+      "text": "بنتك ابتلعت بطارية الريموت؟\n\nالطوارئ فوراً، بدون أكل أو شرب أو تقيؤ، والإسعاف إذا اختنق أو سال لعابه.\n\nالمصادر: NHS (إرشاد مستشفى)، PMC\n\nمين أم بعائلتك عندها طفل صغير وريموتها ينفتح بإصبع؟ ابعتها لها 👇 محتوى تعليمي وليس نصيحة طبية. الإسعاف إذا اختنق.\n\n#سلامة_الأطفال #الإسعافات_الأولية #بطارية #صحتك\n\nمحتوى تعليمي وليس نصيحة طبية",
+      "scheduledTime": "2026-12-21T17:26:00.000Z",
+      "platformSpecificContent": {
+        "tiktok_privacyStatus": "PUBLIC_TO_EVERYONE",
+        "tiktok_title": "بطارية الريموت وطفلك",
+        "tiktok_auto_add_music": false
+      }
+    }
+  ]
+}
