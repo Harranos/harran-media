@@ -1,0 +1,61 @@
+{
+  "kind": "card",
+  "stem": "med-2026-12-24",
+  "channel": "med",
+  "date": "2026-12-24",
+  "title": "جدك وقع؟ لا ترفعه!",
+  "topic": "جدك وقع وما قدر يقوم: لا ترفعه، اسأله وين يوجعه",
+  "draft_only": false,
+  "media": {
+    "post": [
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-med-2026-12-24/post-1.jpg",
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-med-2026-12-24/post-2.jpg",
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-med-2026-12-24/post-3.jpg",
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-med-2026-12-24/post-4.jpg",
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-med-2026-12-24/post-5.jpg"
+    ],
+    "story": [
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-med-2026-12-24/story.jpg"
+    ]
+  },
+  "destinations": [
+    {
+      "key": "instagram:post",
+      "service": "instagram",
+      "accountId": "17841480025586511",
+      "media": "post",
+      "text": "جدك وقع وما قدر يقوم؟ لا ترفعه بنفسك.\n\nاجلس جنبه، هدّيه، واسأله وين يوجعه. راسه أو رقبته أو ظهره أو وركه؟ أو ما يرد عليك؟ أو ما يقدر يقوم؟ الإسعاف، وغطّه بحرام لين يوصلون.\n\nاكتب ١ أو ٢: ترفعه فوراً، أو تسأله أول؟\n\nابعتها لأبوك 👇\n\nالمصادر: NHS، CDC\n\n#fyp #كبار_السن #إسعافات_أولية #أنقذ_أهلك\n\nمحتوى تعليمي وليس نصيحة طبية",
+      "scheduledTime": "2026-12-24T14:57:00.000Z",
+      "platformSpecificContent": {
+        "instagram_contentType": "CAROUSEL",
+        "instagram_is_ai_generated": false
+      }
+    },
+    {
+      "key": "instagram:story",
+      "service": "instagram",
+      "accountId": "17841480025586511",
+      "media": "story",
+      "index": 0,
+      "text": "جدك وقع قدامك وش أول شي؟",
+      "scheduledTime": "2026-12-24T15:27:00.000Z",
+      "platformSpecificContent": {
+        "instagram_contentType": "STORY",
+        "instagram_is_ai_generated": false
+      }
+    },
+    {
+      "key": "tiktok:post",
+      "service": "tiktok",
+      "accountId": "-000BPECanesu56imuVUo_QLtAsTlRYlBVYQ",
+      "media": "post",
+      "text": "جدك وقع وما قدر يقوم؟ لا ترفعه بنفسك.\n\nاجلس جنبه، هدّيه، واسأله وين يوجعه. راسه أو رقبته أو ظهره أو وركه؟ أو ما يرد عليك؟ أو ما يقدر يقوم؟ الإسعاف، وغطّه بحرام لين يوصلون.\n\nاكتب ١ أو ٢: ترفعه فوراً، أو تسأله أول؟\n\nابعتها لأبوك 👇\n\nالمصادر: NHS، CDC\n\n#fyp #كبار_السن #إسعافات_أولية #أنقذ_أهلك\n\nمحتوى تعليمي وليس نصيحة طبية",
+      "scheduledTime": "2026-12-24T14:57:00.000Z",
+      "platformSpecificContent": {
+        "tiktok_privacyStatus": "PUBLIC_TO_EVERYONE",
+        "tiktok_title": "جدك وقع؟ لا ترفعه!",
+        "tiktok_auto_add_music": false
+      }
+    }
+  ]
+}
