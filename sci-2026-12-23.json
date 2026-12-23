@@ -1,0 +1,49 @@
+{
+  "stem": "sci-2026-12-23",
+  "channel": "sci",
+  "title": "إنذار الدخان بغرفتك",
+  "topic": "إنذار الدخان: ضوء صغير وحساس، كل شهر اختبره",
+  "media_url": "https://raw.githubusercontent.com/Harranos/harran-media/m-sci-2026-12-23/sci-2026-12-23.mp4",
+  "publish_at": "2026-12-23T03:54:00.000Z",
+  "draft_only": false,
+  "destinations": [
+    {
+      "service": "instagram",
+      "accountId": "17841463841290864",
+      "text": "كم عمر إنذار الدخان ببيتك؟ جاوب برقم.\nداخله ضوء وحساس: إذا دخل دخان، يرتد الضوء على الحساس ويصرخ الإنذار. ٥٩٪ من وفيات حرائق البيوت (أمريكا ٢٠١٨-٢٠٢٢) كانت بدون إنذار شغال.\nاختبره كل شهر، وبدّله إذا عمره ١٠ سنين.\nابعتها لأبوك الحين 👇\nتمثيل تعليمي مبسّط. المصدر: NFPA\n📚 المصادر: NFPA - Smoke Alarms in US Home Fires، NFPA - Learn More About Smoke Alarms، PMC - Response of Smoke Detectors to Monodisperse Aerosols\n\n#إنذار_الدخان #سلامة_البيت #الحريق #علوم #معلومة_علمية",
+      "platformSpecificContent": {
+        "instagram_contentType": "REEL",
+        "instagram_is_ai_generated": true,
+        "instagram_first_comment": "كم عمر إنذار الدخان ببيتك؟ جاوب برقم 👇"
+      }
+    },
+    {
+      "service": "youtube",
+      "accountId": "UCwugKgXvTc3c90hLpT0rpYQ",
+      "text": "كم عمر إنذار الدخان ببيتك؟ جاوب برقم.\nداخله ضوء وحساس: إذا دخل دخان، يرتد الضوء على الحساس ويصرخ الإنذار. ٥٩٪ من وفيات حرائق البيوت (أمريكا ٢٠١٨-٢٠٢٢) كانت بدون إنذار شغال.\nاختبره كل شهر، وبدّله إذا عمره ١٠ سنين.\nابعتها لأبوك الحين 👇\nتمثيل تعليمي مبسّط. المصدر: NFPA\n📚 المصادر: NFPA - Smoke Alarms in US Home Fires، NFPA - Learn More About Smoke Alarms، PMC - Response of Smoke Detectors to Monodisperse Aerosols\n\n#إنذار_الدخان #سلامة_البيت #الحريق",
+      "platformSpecificContent": {
+        "youtube_title": "إنذار الدخان بغرفتك",
+        "youtube_privacyStatus": "public",
+        "youtube_containsSyntheticMedia": true,
+        "youtube_first_comment": "كم عمر إنذار الدخان ببيتك؟ جاوب برقم 👇"
+      }
+    },
+    {
+      "service": "tiktok",
+      "accountId": "-000hbGR1COG-pTPxlw8vv7lOnUlUgGBKMDH",
+      "text": "كم عمر إنذار الدخان ببيتك؟ جاوب برقم.\nداخله ضوء وحساس: إذا دخل دخان، يرتد الضوء على الحساس ويصرخ الإنذار. ٥٩٪ من وفيات حرائق البيوت (أمريكا ٢٠١٨-٢٠٢٢) كانت بدون إنذار شغال.\nاختبره كل شهر، وبدّله إذا عمره ١٠ سنين.\nابعتها لأبوك الحين 👇\nتمثيل تعليمي مبسّط. المصدر: NFPA\n📚 المصادر: NFPA - Smoke Alarms in US Home Fires، NFPA - Learn More About Smoke Alarms، PMC - Response of Smoke Detectors to Monodisperse Aerosols\n\n#إنذار_الدخان #سلامة_البيت #الحريق #علوم #معلومة_علمية",
+      "platformSpecificContent": {
+        "tiktok_privacyStatus": "PUBLIC_TO_EVERYONE",
+        "tiktok_is_aigc": true,
+        "tiktok_first_comment": "كم عمر إنذار الدخان ببيتك؟ جاوب برقم 👇"
+      }
+    }
+  ],
+  "reply_bank": [
+    "حرانكو: اختبره كل شهر بزر الاختبار، وإذا ما صفر لا تعتمد عليه.",
+    "حرانكو: الجهاز يُبدّل كله إذا عمره أكثر من عشر سنين، حسب NFPA.",
+    "مساعد الذكاء الاصطناعي: الإنذار الضوئي يشوف الدخان لما يرد الضوء على الحساس.",
+    "حرانكو: الرقم تسعة وخمسين بالمئة لأمريكا بين ٢٠١٨ و٢٠٢٢، وفيه ثلاثة وأربعين بلا إنذار وستة عشر إنذار ما اشتغل.",
+    "مساعد الذكاء الاصطناعي: إذا صفر الإنذار بحريق حقيقي، اطلع من البيت واتصل بالطوارئ."
+  ]
+}
