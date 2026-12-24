@@ -1,0 +1,60 @@
+{
+  "stem": "med-2026-12-24",
+  "channel": "med",
+  "title": "قهوة العصر وما جاك نوم؟",
+  "topic": "قهوة العصر: ليش ما يجيك نوم، آخر كوب بدري وسبع ساعات نوم",
+  "media_url": "https://raw.githubusercontent.com/Harranos/harran-media/m-med-2026-12-24/med-2026-12-24.mp4",
+  "publish_at": "2026-12-24T03:34:00.000Z",
+  "draft_only": false,
+  "destinations": [
+    {
+      "service": "instagram",
+      "accountId": "17841480025586511",
+      "text": "شربت قهوة العصر وما جاك نوم؟\nدراسة وجدت إن قهوة قبل نومك بست ساعات ممكن تنقص نومك، والبالغين يحتاجون سبع ساعات على الأقل. خلّ آخر كوب أبكر بكثير من نومك.\nاكتب ١ أو ٢: قهوتك الأخيرة قبل الظهر أو بعد الظهر؟\nمحتوى تعليمي وليس نصيحة طبية. المصادر: NIH، CDC\n📚 المصادر: NIH PMC - Effects of caffeine taken 0, 3 or 6 hours before bedtime on sleep (Drake et al., 2013)، CDC - FastStats: Sleep in Adults\n\n#النوم #القهوة #صحة_العائلة #جسمك_يتكلم #طب",
+      "platformSpecificContent": {
+        "instagram_contentType": "REEL",
+        "instagram_is_ai_generated": true,
+        "instagram_first_comment": "أبو سلامة: اكتب ١ أو ٢: قهوتك الأخيرة قبل الظهر أو بعد الظهر؟"
+      }
+    },
+    {
+      "service": "youtube",
+      "accountId": "UCWsovK573vMboswx1-LRdgw",
+      "text": "ليش قهوة العصر تطيّر النوم؟ دراسة وجدت إن قهوة قبل نومك بست ساعات ممكن تنقص نومك، والبالغين يحتاجون سبع ساعات نوم على الأقل. خلّ آخر كوب أبكر بكثير من نومك. اكتب ١ أو ٢: قهوتك الأخيرة قبل الظهر أو بعد الظهر؟ محتوى تعليمي وليس نصيحة طبية.\n\n#النوم #القهوة #صحة_العائلة",
+      "platformSpecificContent": {
+        "youtube_title": "قهوة العصر وما جاك نوم؟",
+        "youtube_privacyStatus": "public",
+        "youtube_containsSyntheticMedia": true,
+        "youtube_first_comment": "أبو سلامة: اكتب ١ أو ٢: قهوتك الأخيرة قبل الظهر أو بعد الظهر؟"
+      }
+    },
+    {
+      "service": "tiktok",
+      "accountId": "-000BPECanesu56imuVUo_QLtAsTlRYlBVYQ",
+      "text": "شربت قهوة العصر وما جاك نوم؟ دراسة وجدت إن قهوة قبل نومك بست ساعات ممكن تنقص نومك، والبالغين يحتاجون سبع ساعات نوم على الأقل. خلّ آخر كوب أبكر بكثير من نومك. اكتب ١ أو ٢: قهوتك الأخيرة قبل الظهر أو بعد الظهر؟ محتوى تعليمي وليس نصيحة طبية.\n\n#النوم #القهوة #صحة_العائلة #جسمك_يتكلم #طب",
+      "platformSpecificContent": {
+        "tiktok_privacyStatus": "PUBLIC_TO_EVERYONE",
+        "tiktok_is_aigc": true,
+        "tiktok_first_comment": "أبو سلامة: اكتب ١ أو ٢: قهوتك الأخيرة قبل الظهر أو بعد الظهر؟"
+      }
+    }
+  ],
+  "reply_bank": [
+    "أبو سلامة: الكافيين يبقى بجسمك ساعات، فخلّ آخر كوب أبكر بكثير من نومك.",
+    "أبو سلامة: دراسة وجدت إن قهوة قبل النوم بست ساعات تنقص النوم.",
+    "مساعد الذكاء الاصطناعي: البالغين يحتاجون سبع ساعات نوم على الأقل.",
+    "أبو سلامة: جرّب تقدّم آخر كوب وشوف نومك.",
+    "مساعد الذكاء الاصطناعي: إذا نومك سيئ باستمرار، كلّم طبيبك."
+  ],
+  "ai_label_required": true,
+  "series": "جسمك يتكلم",
+  "episode_no": 2,
+  "pillar": "B",
+  "primary_cta": "comment",
+  "binary_question": "اكتب ١ أو ٢: قهوتك الأخيرة قبل الظهر أو بعد الظهر؟",
+  "reply_seeds": [
+    "أشرب قهوة العصر وأنام عادي، ليش؟",
+    "الشاي مثل القهوة؟",
+    "كم كوب بالنهار كثير؟"
+  ]
+}
