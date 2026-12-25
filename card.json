@@ -1,0 +1,30 @@
+{
+  "kind": "card",
+  "stem": "med-2026-12-28",
+  "channel": "med",
+  "date": "2026-12-28",
+  "title": "متى آخر كوب قهوة؟",
+  "topic": "آخر كوب قهوة باليوم متى",
+  "draft_only": false,
+  "media": {
+    "post": [],
+    "story": [
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-med-2026-12-28/story.jpg"
+    ]
+  },
+  "destinations": [
+    {
+      "key": "instagram:story",
+      "service": "instagram",
+      "accountId": "17841480025586511",
+      "media": "story",
+      "index": 0,
+      "text": "آخر كوب قهوة متى تشربه؟",
+      "scheduledTime": "2026-12-28T15:51:00.000Z",
+      "platformSpecificContent": {
+        "instagram_contentType": "STORY",
+        "instagram_is_ai_generated": false
+      }
+    }
+  ]
+}
