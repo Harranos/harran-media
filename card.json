@@ -1,0 +1,46 @@
+{
+  "kind": "card",
+  "stem": "sci-2027-01-01",
+  "channel": "sci",
+  "date": "2027-01-01",
+  "title": "إنذار الدخان ببيتك شغال؟",
+  "topic": "إنذار الدخان: ضوء وحساس، اختبره كل شهر وبدّله بعد عشر سنين",
+  "draft_only": false,
+  "media": {
+    "post": [
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-sci-2027-01-01/post-1.jpg",
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-sci-2027-01-01/post-2.jpg",
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-sci-2027-01-01/post-3.jpg",
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-sci-2027-01-01/post-4.jpg",
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-sci-2027-01-01/post-5.jpg"
+    ],
+    "story": []
+  },
+  "destinations": [
+    {
+      "key": "instagram:post",
+      "service": "instagram",
+      "accountId": "17841463841290864",
+      "media": "post",
+      "text": "كم عمر إنذار الدخان ببيتك؟ جاوب برقم.\n\nالنوع الضوئي داخله ضوء وحساس: إذا دخل دخان، يرتد الضوء على الحساس ويصرخ الإنذار. ٥٩٪ من وفيات حرائق البيوت (أمريكا ٢٠١٨-٢٠٢٢) كانت بدون إنذار شغال.\n\nاختبره كل شهر، وبدّله إذا عمره ١٠ سنين.\n\nابعتها لأبوك الحين 👇\n\nالمصادر: NFPA، NIST\n\n#fyp #سلامة_المنزل #إنذار_الدخان #هندسة",
+      "scheduledTime": "2027-01-01T15:12:00.000Z",
+      "platformSpecificContent": {
+        "instagram_contentType": "CAROUSEL",
+        "instagram_is_ai_generated": false
+      }
+    },
+    {
+      "key": "tiktok:post",
+      "service": "tiktok",
+      "accountId": "-000hbGR1COG-pTPxlw8vv7lOnUlUgGBKMDH",
+      "media": "post",
+      "text": "كم عمر إنذار الدخان ببيتك؟ جاوب برقم.\n\nالنوع الضوئي داخله ضوء وحساس: إذا دخل دخان، يرتد الضوء على الحساس ويصرخ الإنذار. ٥٩٪ من وفيات حرائق البيوت (أمريكا ٢٠١٨-٢٠٢٢) كانت بدون إنذار شغال.\n\nاختبره كل شهر، وبدّله إذا عمره ١٠ سنين.\n\nابعتها لأبوك الحين 👇\n\nالمصادر: NFPA، NIST\n\n#fyp #سلامة_المنزل #إنذار_الدخان #هندسة",
+      "scheduledTime": "2027-01-01T15:12:00.000Z",
+      "platformSpecificContent": {
+        "tiktok_privacyStatus": "PUBLIC_TO_EVERYONE",
+        "tiktok_title": "إنذار الدخان ببيتك شغال؟",
+        "tiktok_auto_add_music": false
+      }
+    }
+  ]
+}
