@@ -1,49 +1,51 @@
 {
-  "stem": "sci-2026-12-29",
-  "channel": "sci",
-  "title": "دفايتك على التوصيلة؟",
-  "topic": "الدفاية على التوصيلة: السلك يسخن ويذوب",
-  "media_url": "https://raw.githubusercontent.com/Harranos/harran-media/m-sci-2026-12-29/sci-2026-12-29.mp4",
-  "publish_at": "2026-12-29T04:06:00.000Z",
-  "draft_only": false,
-  "destinations": [
-    {
-      "service": "instagram",
-      "accountId": "17841463841290864",
-      "text": "أبوك ينام ودفايته على التوصيلة؟\nالتوصيلة ممكن تسخن وتولّع. فيش الدفاية بالجدار مباشرة، خلّها متر تقريباً عن أي شي يحترق، وطفّها قبل النوم. وإذا صار حريق اطلعوا واتصلوا من برا بالإسعاف أو الدفاع المدني.\nالتوصيلة تكفي للدفاية؟ اكتب ١ إيه، ٢ لا\nابعتها لأبوك اللي ينام والدفاية شغالة.\nمحتوى تعليمي وليس نصيحة طبية. المصادر: CPSC، NOAA، NIH، NFPA\n📚 المصادر: NIH ORS - Play it Safe When Using Space Heaters، NWS - Virginia Winter Weather Awareness Week، NOAA - Winter preparedness tips\n\n#سلامة_البيت #دفاية #الشتاء #علوم #معلومة_علمية",
-      "platformSpecificContent": {
-        "instagram_contentType": "REEL",
-        "instagram_is_ai_generated": true,
-        "instagram_first_comment": "التوصيلة تكفي للدفاية؟ اكتب ١ إيه، ٢ لا"
-      }
-    },
-    {
-      "service": "youtube",
-      "accountId": "UCwugKgXvTc3c90hLpT0rpYQ",
-      "text": "أبوك ينام ودفايته على التوصيلة؟\nالتوصيلة ممكن تسخن وتولّع. فيش الدفاية بالجدار مباشرة، خلّها متر تقريباً عن أي شي يحترق، وطفّها قبل النوم. وإذا صار حريق اطلعوا واتصلوا من برا بالإسعاف أو الدفاع المدني.\nالتوصيلة تكفي للدفاية؟ اكتب ١ إيه، ٢ لا\nابعتها لأبوك اللي ينام والدفاية شغالة.\nمحتوى تعليمي وليس نصيحة طبية. المصادر: CPSC، NOAA، NIH، NFPA\n📚 المصادر: NIH ORS - Play it Safe When Using Space Heaters، NWS - Virginia Winter Weather Awareness Week، NOAA - Winter preparedness tips\n\n#سلامة_البيت #دفاية #الشتاء",
-      "platformSpecificContent": {
-        "youtube_title": "دفايتك على التوصيلة؟",
-        "youtube_privacyStatus": "public",
-        "youtube_containsSyntheticMedia": true,
-        "youtube_first_comment": "التوصيلة تكفي للدفاية؟ اكتب ١ إيه، ٢ لا"
-      }
-    },
-    {
-      "service": "tiktok",
-      "accountId": "-000hbGR1COG-pTPxlw8vv7lOnUlUgGBKMDH",
-      "text": "أبوك ينام ودفايته على التوصيلة؟\nالتوصيلة ممكن تسخن وتولّع. فيش الدفاية بالجدار مباشرة، خلّها متر تقريباً عن أي شي يحترق، وطفّها قبل النوم. وإذا صار حريق اطلعوا واتصلوا من برا بالإسعاف أو الدفاع المدني.\nالتوصيلة تكفي للدفاية؟ اكتب ١ إيه، ٢ لا\nابعتها لأبوك اللي ينام والدفاية شغالة.\nمحتوى تعليمي وليس نصيحة طبية. المصادر: CPSC، NOAA، NIH، NFPA\n📚 المصادر: NIH ORS - Play it Safe When Using Space Heaters، NWS - Virginia Winter Weather Awareness Week، NOAA - Winter preparedness tips\n\n#سلامة_البيت #دفاية #الشتاء #علوم #معلومة_علمية",
-      "platformSpecificContent": {
-        "tiktok_privacyStatus": "PUBLIC_TO_EVERYONE",
-        "tiktok_is_aigc": true,
-        "tiktok_first_comment": "التوصيلة تكفي للدفاية؟ اكتب ١ إيه، ٢ لا"
-      }
-    }
-  ],
-  "reply_bank": [
-    "مساعد الذكاء الاصطناعي: فيش الدفاية بمقبس الجدار مباشرة، بلا توصيلة.",
-    "مساعد الذكاء الاصطناعي: خلّها متر تقريباً عن الستارة والفرش.",
-    "مساعد الذكاء الاصطناعي: طفّها قبل ما تنام.",
-    "مساعد الذكاء الاصطناعي: إذا الفيش أو المقبس حار، وقّف الدفاية وخلّ كهربائي يشوفه.",
-    "مساعد الذكاء الاصطناعي: إذا صار حريق، اطلعوا واتصلوا من برا."
-  ]
+ "stem": "sci-2026-12-29",
+ "channel": "sci",
+ "title": "دفايتك على التوصيلة؟",
+ "topic": "الدفاية على التوصيلة: السلك يسخن ويذوب",
+ "media_url": "https://raw.githubusercontent.com/Harranos/harran-media/m-sci-2026-12-29/sci-2026-12-29.mp4",
+ "publish_at": "2026-12-29T04:06:00.000Z",
+ "draft_only": true,
+ "destinations": [
+  {
+   "service": "instagram",
+   "accountId": "17841463841290864",
+   "text": "أبوك ينام ودفايته على التوصيلة؟\nالتوصيلة ممكن تسخن وتولّع. فيش الدفاية بالجدار مباشرة، خلّها متر تقريباً عن أي شي يحترق، وطفّها قبل النوم. وإذا صار حريق اطلعوا واتصلوا من برا بالإسعاف أو الدفاع المدني.\nالتوصيلة تكفي للدفاية؟ اكتب ١ إيه، ٢ لا\nابعتها لأبوك اللي ينام والدفاية شغالة.\nمحتوى تعليمي وليس نصيحة طبية. المصادر: CPSC، NOAA، NIH، NFPA\n📚 المصادر: NIH ORS - Play it Safe When Using Space Heaters، NWS - Virginia Winter Weather Awareness Week، NOAA - Winter preparedness tips\n\n#سلامة_البيت #دفاية #الشتاء #علوم #معلومة_علمية",
+   "platformSpecificContent": {
+    "instagram_contentType": "REEL",
+    "instagram_is_ai_generated": true,
+    "instagram_first_comment": "التوصيلة تكفي للدفاية؟ اكتب ١ إيه، ٢ لا"
+   }
+  },
+  {
+   "service": "youtube",
+   "accountId": "UCwugKgXvTc3c90hLpT0rpYQ",
+   "text": "أبوك ينام ودفايته على التوصيلة؟\nالتوصيلة ممكن تسخن وتولّع. فيش الدفاية بالجدار مباشرة، خلّها متر تقريباً عن أي شي يحترق، وطفّها قبل النوم. وإذا صار حريق اطلعوا واتصلوا من برا بالإسعاف أو الدفاع المدني.\nالتوصيلة تكفي للدفاية؟ اكتب ١ إيه، ٢ لا\nابعتها لأبوك اللي ينام والدفاية شغالة.\nمحتوى تعليمي وليس نصيحة طبية. المصادر: CPSC، NOAA، NIH، NFPA\n📚 المصادر: NIH ORS - Play it Safe When Using Space Heaters، NWS - Virginia Winter Weather Awareness Week، NOAA - Winter preparedness tips\n\n#سلامة_البيت #دفاية #الشتاء",
+   "platformSpecificContent": {
+    "youtube_title": "دفايتك على التوصيلة؟",
+    "youtube_privacyStatus": "public",
+    "youtube_containsSyntheticMedia": true,
+    "youtube_first_comment": "التوصيلة تكفي للدفاية؟ اكتب ١ إيه، ٢ لا"
+   }
+  },
+  {
+   "service": "tiktok",
+   "accountId": "-000hbGR1COG-pTPxlw8vv7lOnUlUgGBKMDH",
+   "text": "أبوك ينام ودفايته على التوصيلة؟\nالتوصيلة ممكن تسخن وتولّع. فيش الدفاية بالجدار مباشرة، خلّها متر تقريباً عن أي شي يحترق، وطفّها قبل النوم. وإذا صار حريق اطلعوا واتصلوا من برا بالإسعاف أو الدفاع المدني.\nالتوصيلة تكفي للدفاية؟ اكتب ١ إيه، ٢ لا\nابعتها لأبوك اللي ينام والدفاية شغالة.\nمحتوى تعليمي وليس نصيحة طبية. المصادر: CPSC، NOAA، NIH، NFPA\n📚 المصادر: NIH ORS - Play it Safe When Using Space Heaters، NWS - Virginia Winter Weather Awareness Week، NOAA - Winter preparedness tips\n\n#سلامة_البيت #دفاية #الشتاء #علوم #معلومة_علمية",
+   "platformSpecificContent": {
+    "tiktok_privacyStatus": "PUBLIC_TO_EVERYONE",
+    "tiktok_is_aigc": true,
+    "tiktok_first_comment": "التوصيلة تكفي للدفاية؟ اكتب ١ إيه، ٢ لا"
+   }
+  }
+ ],
+ "reply_bank": [
+  "مساعد الذكاء الاصطناعي: فيش الدفاية بمقبس الجدار مباشرة، بلا توصيلة.",
+  "مساعد الذكاء الاصطناعي: خلّها متر تقريباً عن الستارة والفرش.",
+  "مساعد الذكاء الاصطناعي: طفّها قبل ما تنام.",
+  "مساعد الذكاء الاصطناعي: إذا الفيش أو المقبس حار، وقّف الدفاية وخلّ كهربائي يشوفه.",
+  "مساعد الذكاء الاصطناعي: إذا صار حريق، اطلعوا واتصلوا من برا."
+ ],
+ "moved_to": "2026-12-28",
+ "note": "scheduled in Schedchie for the new day (owner 2026-12-25: 3 a week each); never post from this branch"
 }
