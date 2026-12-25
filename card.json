@@ -1,0 +1,30 @@
+{
+  "kind": "card",
+  "stem": "sci-2026-12-27",
+  "channel": "sci",
+  "date": "2026-12-27",
+  "title": "إنذار الدخان ببيتك شغال؟",
+  "topic": "إنذار الدخان: ضوء وحساس، اختبره كل شهر وبدّله بعد عشر سنين",
+  "draft_only": false,
+  "media": {
+    "post": [],
+    "story": [
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-sci-2026-12-27/story.jpg"
+    ]
+  },
+  "destinations": [
+    {
+      "key": "instagram:story",
+      "service": "instagram",
+      "accountId": "17841463841290864",
+      "media": "story",
+      "index": 0,
+      "text": "إنذار الدخان متى جربته؟",
+      "scheduledTime": "2026-12-27T16:47:00.000Z",
+      "platformSpecificContent": {
+        "instagram_contentType": "STORY",
+        "instagram_is_ai_generated": false
+      }
+    }
+  ]
+}
