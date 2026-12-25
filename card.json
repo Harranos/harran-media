@@ -1,0 +1,46 @@
+{
+  "kind": "card",
+  "stem": "med-2026-12-26",
+  "channel": "med",
+  "date": "2026-12-26",
+  "title": "ساق أبوك تورمت بعد السفر؟",
+  "topic": "ساق وحدة تورمت بعد سفر طويل: علامات الجلطة ومتى الدكتور ومتى الإسعاف",
+  "draft_only": false,
+  "media": {
+    "post": [
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-med-2026-12-26/post-1.jpg",
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-med-2026-12-26/post-2.jpg",
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-med-2026-12-26/post-3.jpg",
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-med-2026-12-26/post-4.jpg",
+      "https://raw.githubusercontent.com/Harranos/harran-media/c-med-2026-12-26/post-5.jpg"
+    ],
+    "story": []
+  },
+  "destinations": [
+    {
+      "key": "instagram:post",
+      "service": "instagram",
+      "accountId": "17841480025586511",
+      "media": "post",
+      "text": "أبوك مسافر ساعات وما يبي يوقف؟\n\nالسفر فوق ٤ ساعات ممكن يزيد احتمال جلطة بالساق. ساق وحدة منتفخة أو حارة أو توجع؟ دكتور اليوم. ضيق نفس فجأة أو ألم صدر؟ الإسعاف فوراً. ونص المصابين تقريباً ما تطلع عليهم علامات.\n\nبالطريق: قم وامشِ كل ساعة أو ساعتين، وانت جالس حرّك كعبك.\n\nابعتها لأبوك قبل السفرة 👇\n\nالمصادر: CDC، NHS\n\n#fyp #السفر #جلطة #أنقذ_أهلك\n\nمحتوى تعليمي وليس نصيحة طبية",
+      "scheduledTime": "2026-12-26T16:27:00.000Z",
+      "platformSpecificContent": {
+        "instagram_contentType": "CAROUSEL",
+        "instagram_is_ai_generated": false
+      }
+    },
+    {
+      "key": "tiktok:post",
+      "service": "tiktok",
+      "accountId": "-000BPECanesu56imuVUo_QLtAsTlRYlBVYQ",
+      "media": "post",
+      "text": "أبوك مسافر ساعات وما يبي يوقف؟\n\nالسفر فوق ٤ ساعات ممكن يزيد احتمال جلطة بالساق. ساق وحدة منتفخة أو حارة أو توجع؟ دكتور اليوم. ضيق نفس فجأة أو ألم صدر؟ الإسعاف فوراً. ونص المصابين تقريباً ما تطلع عليهم علامات.\n\nبالطريق: قم وامشِ كل ساعة أو ساعتين، وانت جالس حرّك كعبك.\n\nابعتها لأبوك قبل السفرة 👇\n\nالمصادر: CDC، NHS\n\n#fyp #السفر #جلطة #أنقذ_أهلك\n\nمحتوى تعليمي وليس نصيحة طبية",
+      "scheduledTime": "2026-12-26T16:27:00.000Z",
+      "platformSpecificContent": {
+        "tiktok_privacyStatus": "PUBLIC_TO_EVERYONE",
+        "tiktok_title": "ساق أبوك تورمت بعد السفر؟",
+        "tiktok_auto_add_music": false
+      }
+    }
+  ]
+}
